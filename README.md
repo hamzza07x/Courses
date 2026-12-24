@@ -186,10 +186,6 @@ If you find an issue or have an idea that could improve the learning materials, 
 
 Please ensure that contributions are educational, accurate, well-structured, and easy to understand.
 
-## 📜 License
-
-Please refer to the repository's license file for the applicable usage and distribution terms.
-
 ## 👨‍💻 Maintainer
 
 **Muhammad Hamza**
