@@ -1,0 +1,12 @@
+# Copy to .gitignore in a real repository
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+build/
+app_static
+app_shared
+core
+*.swp
